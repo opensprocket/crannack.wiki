@@ -5,15 +5,15 @@ Welcome to the Crannack Storyverse Wiki!
 
 ## Community Resources
 - [Join us on Discord!](https://discord.gg/AGrHUZy) (Cannon Fodder Discord Server)
-- [Writing Guidelines]()
-- [Community Standards]()
+- [Writing Guidelines](https://github.com/opensprocket/crannack/wiki/writing-guidelines)
+- [Community Standards](https://github.com/opensprocket/crannack/wiki/community-standards)
 
 ## Table of Contents
 
 - [Crannack System]()
 - [Magic](https://github.com/opensprocket/crannack/wiki/magic)
-- [Races]()
-- [Tech]()
+- [Races](https://github.com/opensprocket/crannack/wiki/races)
+- [Tech](https://github.com/opensprocket/crannack/wiki/tech)
 
 ## Construction Resources 
 (move this sooner rather than later)
